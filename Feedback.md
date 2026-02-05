@@ -4,7 +4,7 @@ Este documento recoge la valoración constructiva sobre la documentación y func
 
 ---
 
-##  Compañero 1: Javier
+##  Compañero 1: [Javier](https://github.com/javierosky1)
 
 ### 1. README.md
 *  **Simple y directo:** La información va al grano, lo cual facilita una lectura rápida.
@@ -26,7 +26,7 @@ Este documento recoge la valoración constructiva sobre la documentación y func
 
 ---
 
-##  Compañero 2: Rubén (Fompe)
+##  Compañero 2: Rubén ([Foompe](https://github.com/Foompe))
 
 ### 1. README.md
 *  **Estructura excelente:** Muy bien organizado.
