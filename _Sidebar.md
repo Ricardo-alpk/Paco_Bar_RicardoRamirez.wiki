@@ -18,4 +18,9 @@
 4. [Despliegue en iOS (Apple App Store)](#4-despliegue-en-ios-apple-app-store)
 5. [Despliegue en Web (Firebase Hosting)](#5-despliegue-en-web-firebase-hosting)
 
+## Índice de (FeedBack) Valoraciones
+
+1. [Compañero 1: Javier](#compañero-1-javier)
+2. [Compañero 2: Rubén (Foompe)](#compañero-2-rubén-foompe)
+
 ---
