@@ -24,5 +24,14 @@
 # - Rubén - Alias(Fompe)
 
 ## Readme principal del proyecto:
+-Readme muy bien estructurado, cuenta con un esquema muy visual para visualizar las carpetas.
 
 
+
+## Documentación del proyecto
+
+## Tooltips y Snackbar
+
+## Manual de Usuario
+
+## Guía de despliegue
