@@ -6,8 +6,6 @@ Este documento recoge la valoración constructiva sobre la documentación y func
 
 ##  Compañero 1: [Javier](https://github.com/javierosky1)
 
-![Puntuación](https://img.shields.io/badge/Puntuación-9.5%2F10-brightgreen)
-
 ### 1. README.md
 *  **Simple y directo:** La información va al grano, lo cual facilita una lectura rápida.
 *  **A mejorar:** Se echan en falta **capturas de pantalla (screenshots)** de la aplicación. Visualizar cómo queda la interfaz a primera vista ayudaría mucho a entender el proyecto antes de descargarlo.
