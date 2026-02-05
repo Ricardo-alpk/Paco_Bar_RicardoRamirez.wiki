@@ -110,3 +110,49 @@ Para subir la app a la tienda de Google, generaremos un archivo `.aab` (Android 
     * Entra en [App Store Connect](https://appstoreconnect.apple.com/).
     * Selecciona la "Build" que acabas de subir.
     * Rellena los metadatos (textos, capturas, precios) y envía la app para "Review".
+
+
+## 5. Despliegue en Web (Firebase Hosting)
+
+Como alternativa, podemos desplegar la versión web en la infraestructura de Google mediante Firebase Hosting.
+
+### Requisitos previos:
+* Tener **Node.js** instalado.
+* Tener una cuenta de Google activa.
+
+### Pasos:
+
+1.  **Instalar Firebase CLI:**
+    Si no tienes las herramientas de Firebase instaladas, abre una terminal y ejecuta:
+    ```bash
+    npm install -g firebase-tools
+    ```
+    Una vez instalado, inicia sesión con tu cuenta de Google:
+    ```bash
+    firebase login
+    ```
+
+2.  **Inicializar el proyecto:**
+    En la raíz de tu proyecto `paco_bar`, ejecuta:
+    ```bash
+    firebase init hosting
+    ```
+    Responde a las preguntas de configuración de la siguiente manera:
+    * **Project:** Selecciona "Use an existing project" (si ya creaste uno en la consola) o "Create a new project".
+    * **Public directory:** Escribe `build/web` (Importante: esta es la ruta donde Flutter genera los archivos).
+    * **Configure as a single-page app (rewrite all urls to /index.html)?** Escribe **Yes** (y).
+    * **Set up automatic builds and deploys with GitHub?** Opcional (N/n por ahora).
+    * **File build/web/index.html already exists. Overwrite?** Escribe **No** (n) para no borrar el archivo de Flutter.
+
+3.  **Compilar la aplicación:**
+    Genera la versión de producción de Flutter:
+    ```bash
+    flutter build web --release
+    ```
+
+4.  **Desplegar:**
+    Sube los archivos a los servidores de Google:
+    ```bash
+    firebase deploy
+    ```
+    Al finalizar, la terminal te mostrará la **Hosting URL** donde tu aplicación está activa.
