@@ -1,37 +1,49 @@
-# Feedback 
+# Feedback de Documentación - Paco Bar
 
-# - Javier
-## Readme principal del proyecto:
--Es simple y va directo al grano.
--Podría añadir unas imágenes genéricas de la aplicación para ver como se ve a primera vista.
+Este documento recoge la valoración constructiva sobre la documentación y funcionalidades de UX implementadas por los compañeros del curso.
 
-## Documentación del proyecto
+---
 
--Comentarios simples.
--Hace pocas referencias a las variables en la Documentación
+##  Compañero 1: Javier
 
-## Tooltips y Snackbar
--Usa visiblemente un solo snackbar.
--No usa tooltips.
+### 1. README.md
+*  **Simple y directo:** La información va al grano, lo cual facilita una lectura rápida.
+*  **A mejorar:** Se echan en falta **capturas de pantalla (screenshots)** de la aplicación. Visualizar cómo queda la interfaz a primera vista ayudaría mucho a entender el proyecto antes de descargarlo.
 
-## Manual de Usuario
--Es simple y va al grano.
+### 2. Documentación del Código (Dart Doc)
+*  **Comentarios claros:** Los comentarios son simples y fáciles de entender.
+*  **A mejorar:** Se hacen pocas referencias cruzadas a variables o clases (usando `[]`). Enriquecer esto facilitaría la navegación por la API.
 
-## Guía de despliegue
-- La guía de despliegue tiene lo justo al contar únicamente con 2 formas de despliegue
+### 3. UX: Tooltips y Snackbars
+*  **Feedback visual:** Solo se aprecia el uso de un Snackbar. Sería recomendable añadir más feedback en acciones de guardado o error.
+*  **Accesibilidad:** No se han encontrado Tooltips. Implementarlos mejoraría la experiencia para usuarios nuevos que desconocen los iconos.
 
+### 4. Manual de Usuario
+*  **Concision:** Es un manual simple que cumple su función sin rodeos.
 
-# - Rubén - Alias(Fompe)
+### 5. Guía de Despliegue
+*  **Contenido:** La guía es funcional pero limitada, ya que cuenta únicamente con 2 formas de despliegue. Ampliar a más plataformas aportaría valor.
 
-## Readme principal del proyecto:
--Readme muy bien estructurado, cuenta con un esquema muy visual para visualizar las carpetas.
+---
 
+##  Compañero 2: Rubén (Fompe)
 
+### 1. README.md
+*  **Estructura excelente:** Muy bien organizado.
+*  **Visualización:** El esquema de árbol para mostrar la estructura de carpetas es un gran acierto, ayuda mucho a entender la arquitectura del proyecto rápidamente.
 
-## Documentación del proyecto
+### 2. Documentación del Código (Dart Doc)
+*  **A mejorar:** Los comentarios son muy detallados, pero en ocasiones **excesivamente largos**. Se podrían sintetizar para agilizar la lectura sin perder información relevante.
 
-## Tooltips y Snackbar
+### 3. UX: Tooltips y Snackbars
+*  **Intuitivo:** El uso de Tooltips en cada opción facilita mucho el uso de la app.
+*  **Feedback constante:** Los Snackbars están correctamente implementados en todas las acciones críticas (añadir producto, guardar pedido, guardar mesa).
 
-## Manual de Usuario
+### 4. Manual de Usuario
+*  **Completo:** Un manual muy detallado que cubre todos los aspectos de la aplicación.
 
-## Guía de despliegue
+### 5. Guía de Despliegue
+*  **Equilibrio:** Es una guía completa pero simple de seguir, lo cual es ideal para evitar errores en el proceso de DevOps.
+
+---
+> *Feedback realizado por: Ricardo Ramirez*
