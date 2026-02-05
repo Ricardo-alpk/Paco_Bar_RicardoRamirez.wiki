@@ -43,7 +43,7 @@ Este documento recoge la valoración constructiva sobre la documentación y func
 *  **Completo:** Un manual muy detallado que cubre todos los aspectos de la aplicación.
 
 ### 5. Guía de Despliegue
-*  **Equilibrio:** Es una guía completa pero simple de seguir, lo cual es ideal para evitar errores en el proceso de DevOps.
+*  **Equilibrio:** Es una guía completa pero simple de seguir, lo cual es ideal para evitar errores en el proceso.
 
 ---
 > *Feedback realizado por: Ricardo Ramirez*
